@@ -1,0 +1,1 @@
+La vue a besoin d'un représentation unique et uniforme sur laquelle produire les éléments demandés par le controller. C'est là qu'intervient le template, c'est une sorte de model (RAV avec le MVC), sur lequel peut se calquer chaque tâche généré par la vue. Si vous souhaitez modifier la présentation des tâches, faites vous plaisir dans ce fichier.
